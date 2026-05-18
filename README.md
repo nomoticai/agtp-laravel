@@ -5,10 +5,14 @@ service container. Bind your handler classes via a service provider,
 tag them with `agtp.endpoint`, and `php artisan agtp:serve` runs
 the gateway worker.
 
-Pairs with:
-- [`agtp-php`](../agtp-php/) — the language library
-- [`mod_php`](../mod_php/) — the runtime client (wrapped by the
+Pairs with two Composer packages from the [`agtp-php`][agtp-php-repo]
+repo:
+- [`agtp/agtp-php`][agtp-php] — the language library
+- [`agtp/mod-php`][mod-php] — the runtime client (wrapped by the
   `agtp:serve` artisan command)
+
+The reference `agtpd` daemon (Python) ships from the [AGTP spec
+repo][spec-repo].
 
 ## Requirements
 
@@ -141,7 +145,20 @@ via the container.
 
 ## Related
 
-- [`docs/architecture/server-modules.md`](../docs/architecture/server-modules.md)
-- [`agtp-php/`](../agtp-php/) — the underlying PHP library
-- [`agtp-symfony/`](../agtp-symfony/) — equivalent for Symfony
-- [`agtp_drupal/`](../agtp_drupal/) — equivalent for Drupal
+- [AGTP spec repo][spec-repo] — drafts, `agtpd` reference daemon,
+  cross-language conformance tests
+- [Server-modules architecture][arch] — daemon / module / library
+  layering
+- [`agtp-php`][agtp-php-repo] — handler SDK + `mod_php` runtime
+- [`agtp-symfony`][symfony] — equivalent for Symfony
+- [`agtp-drupal`][drupal] — equivalent for Drupal
+- [`agtp-wordpress`][wp] — equivalent for WordPress
+
+[agtp-php]: https://packagist.org/packages/agtp/agtp-php
+[mod-php]: https://packagist.org/packages/agtp/mod-php
+[agtp-php-repo]: https://github.com/nomoticai/agtp-php
+[spec-repo]: https://github.com/nomoticai/agtp
+[arch]: https://github.com/nomoticai/agtp/blob/main/docs/architecture/server-modules.md
+[symfony]: https://github.com/nomoticai/agtp-symfony
+[drupal]: https://github.com/nomoticai/agtp-drupal
+[wp]: https://github.com/nomoticai/agtp-wordpress
