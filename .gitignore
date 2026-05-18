@@ -1,0 +1,82 @@
+# =============================================================================
+# agtp-laravel — Laravel package wrapping agtp-php
+# =============================================================================
+# Composer: agtp/agtp-laravel
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Secrets — never commit any of these, ever
+# -----------------------------------------------------------------------------
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.der
+*.gpg
+*.asc
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# -----------------------------------------------------------------------------
+# Composer artifacts
+# -----------------------------------------------------------------------------
+vendor/
+composer.lock
+.phpunit.result.cache
+.phpunit.cache/
+
+# PHPUnit coverage reports
+coverage/
+clover.xml
+
+# -----------------------------------------------------------------------------
+# Laravel local-development scaffolding
+# -----------------------------------------------------------------------------
+# A consuming app generates these via artisan; they don't belong in
+# the package repo.
+bootstrap/cache/
+storage/framework/
+storage/logs/
+public/storage
+.phpunit.cache/
+.phpactor.json
+
+# -----------------------------------------------------------------------------
+# Editor / IDE / agent tooling
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------------------------------------------------------------
+# OS junk
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# Local notes / scratchpads
+# -----------------------------------------------------------------------------
+NOTES.md
+TODO.md
+SCRATCH.md
+*.scratch
+*.local
